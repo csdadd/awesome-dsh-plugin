@@ -1,0 +1,7 @@
+url: https://github.com/csdadd/dsh-dynamic-skills
+name: csdadd/dsh-dynamic-skills
+category: skill
+description:
+  en: Render machine-local tool paths, workspace values and other bound template values inside local SKILL.md files at session time.
+  zh: 在会话加载时把本机工具路径、工作区信息和其他绑定的模板值渲染到本地 SKILL.md 中。
+tarball: https://github.com/csdadd/dsh-dynamic-skills/releases/download/v1.0.0/dsh-dynamic-skills-1.0.0.tgz
